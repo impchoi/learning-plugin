@@ -1,0 +1,4 @@
+interface:
+  display_name: "개념 설명"
+  short_description: "개념의 출발점과 형성 과정, 성립 조건별 근거와 실제 응용을 설명합니다"
+  default_prompt: "$math-concept-explanation 이 개념이 어떤 문제에서 출발했고 어떻게 성립하는지 설명해 주세요."

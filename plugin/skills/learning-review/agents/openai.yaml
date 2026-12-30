@@ -1,0 +1,4 @@
+interface:
+  display_name: "복기"
+  short_description: "실제 사고의 흐름을 되짚고 다음 시도에서 줄일 차이를 찾습니다"
+  default_prompt: "$learning-review 제가 거친 과정을 복기하고 다음에는 무엇을 먼저 살펴야 할지 설명해 주세요."

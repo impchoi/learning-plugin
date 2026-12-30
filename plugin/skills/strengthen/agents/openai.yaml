@@ -1,0 +1,4 @@
+interface:
+  display_name: "토론 · 생각 강화"
+  short_description: "선택한 주장이 참이라고 가정하고 가장 강한 논거를 전개합니다"
+  default_prompt: "$strengthen 제가 제시한 생각이 참이라고 가정하고 그 입장에서 논거를 강화해 주세요."

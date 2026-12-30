@@ -1,0 +1,4 @@
+interface:
+  display_name: "토론 · 반론"
+  short_description: "상대의 주장과 충돌하는 관점을 구체적인 근거로 옹호합니다"
+  default_prompt: "$rebut 직전 주장에 맞서 반대 입장을 근거와 함께 주장해 주세요."

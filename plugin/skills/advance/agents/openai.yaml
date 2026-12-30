@@ -1,0 +1,4 @@
+interface:
+  display_name: "토론 · 전진"
+  short_description: "반복되는 쟁점을 닫고 그 결론을 다음 질문에 적용합니다"
+  default_prompt: "$advance 이 쟁점은 지금 합의로 닫고 다음 쟁점으로 전진해 주세요."

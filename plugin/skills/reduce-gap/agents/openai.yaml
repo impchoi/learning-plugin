@@ -1,0 +1,4 @@
+interface:
+  display_name: "복기 · 오차 줄이기"
+  short_description: "해결 조건을 기준으로 우회가 생긴 지점과 바꿀 판단을 찾습니다"
+  default_prompt: "$reduce-gap 제 실제 경로와 더 나은 경로를 비교하고 그 접근을 발견할 질문을 찾아 주세요."

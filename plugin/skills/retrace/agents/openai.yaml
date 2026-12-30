@@ -1,0 +1,4 @@
+interface:
+  display_name: "복기 · 되짚기"
+  short_description: "접근이 다음 생각을 유도하고 다른 가능성을 가린 과정을 짚습니다"
+  default_prompt: "$retrace 제 접근이 어떤 생각을 유도했고 그 때문에 무엇을 놓쳤는지 되짚어 주세요."

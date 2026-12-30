@@ -1,0 +1,25 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "name": "impchoi"
+  },
+  "description": "분야에 관계없이 문제를 풀고 개념을 탐구합니다. 토론에서는 생각 강화, 반론, 합의, 전진을, 복기에서는 되짚기와 오차 줄이기를 각각 선택하거나 전체 과정으로 진행할 수 있습니다.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "composerIcon": "./assets/icon.svg",
+        "defaultPrompt": [
+          "제 접근을 바탕으로 문제를 풀어 주세요.",
+          "이 개념의 발상과 성립 근거를 설명해 주세요."
+        ],
+        "developerName": "impchoi",
+        "displayName": "학습",
+        "logo": "./assets/icon.svg",
+        "shortDescription": "문제 풀이 · 개념 설명 · 토론 · 복기",
+        "longDescription": "분야에 관계없이 문제를 풀고 개념을 탐구합니다. 토론에서는 생각 강화, 반론, 합의, 전진을, 복기에서는 되짚기와 오차 줄이기를 각각 선택하거나 전체 과정으로 진행할 수 있습니다."
+      }
+    }
+  },
+  "name": "math-reasoning",
+  "version": "2.0.0"
+}

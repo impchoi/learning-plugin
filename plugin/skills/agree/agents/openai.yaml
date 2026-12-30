@@ -1,0 +1,4 @@
+interface:
+  display_name: "토론 · 합의"
+  short_description: "강화된 주장 하나와 여러 반론을 하나의 결론으로 종결합니다"
+  default_prompt: "$agree 직전의 강화된 주장과 그에 대한 반론을 하나의 합의로 정리해 주세요."
