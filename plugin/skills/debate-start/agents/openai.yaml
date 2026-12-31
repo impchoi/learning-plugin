@@ -1,0 +1,4 @@
+interface:
+  display_name: "토론 · 토론 시작"
+  short_description: "질문과 주장을 정리하고 반론과 보충에도 쓰는 복사 가능한 양식을 제공합니다"
+  default_prompt: "$debate-start 토론을 시작할 수 있도록 복사 가능한 질문과 답변 양식을 주세요."
